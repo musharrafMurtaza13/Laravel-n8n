@@ -28,6 +28,10 @@ class WebhookDelivery extends Model
 
     public const STATUS_FAILED = 'failed';
 
+    public const STATUSES = [
+        self::STATUS_PENDING, self::STATUS_RETRYING, self::STATUS_SENT, self::STATUS_FAILED,
+    ];
+
     protected $fillable = [
         'event_id', 'event_name', 'actor_type', 'actor_id', 'body', 'status',
     ];

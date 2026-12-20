@@ -28,6 +28,7 @@ class WebhookDispatchTest extends TestCase
             'webhooks.url' => 'https://n8n.test/webhook/laravel-events',
             'webhooks.secret' => self::SECRET,
             'webhooks.events' => ['user.registered'],
+            'webhooks.queue' => 'webhooks', // do not depend on the local .env
         ]);
     }
 
